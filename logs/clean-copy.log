@@ -1,0 +1,27 @@
+PASS bridged_rate_product got=Fraction(6, 1) want=Fraction(6, 1)
+PASS bridged_rate_fraction got=Fraction(1, 4) want=Fraction(1, 4)
+PASS bridged_rate_identity got=Fraction(5, 1) want=Fraction(5, 1)
+PASS better_bridged got='bridged' want='bridged'
+PASS better_direct got='direct' want='direct'
+PASS better_equal got='equal' want='equal'
+PASS fill_full got=100 want=100
+PASS fill_partial got=60 want=60
+PASS fill_zero_available got=0 want=0
+PASS remainder_partial got=40 want=40
+PASS remainder_full got=0 want=0
+PASS output_bridged got=Fraction(60, 1) want=Fraction(60, 1)
+PASS output_fraction got=Fraction(3, 2) want=Fraction(3, 2)
+PASS funded_capped got=40 want=40
+PASS funded_full got=100 want=100
+PASS funded_zero got=0 want=0
+PASS skip_unfunded got=[('a', 10), ('c', 5)] want=[('a', 10), ('c', 5)]
+PASS skip_all_unfunded got=[] want=[]
+PASS two_leg_inverse got=Fraction(1, 1) want=Fraction(1, 1)
+PASS bridged_vs_direct_output got=True want=True
+PASS partial_two_leg_limit got=60 want=60
+PASS remainder_two_leg got=40 want=40
+PASS rate_order_commutes got=Fraction(1, 2) want=Fraction(1, 2)
+PASS output_zero_amount got=Fraction(0, 1) want=Fraction(0, 1)
+cases=24 passed=24 failed=0
+results_sha256=cb226d2c2344194bd0443a43926b70d65f2953b08ed824ee64116998fd6f7eb8
+HARNESS OK
